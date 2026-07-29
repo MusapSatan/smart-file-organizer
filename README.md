@@ -80,7 +80,7 @@ smart-file-organizer/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/smart-file-organizer.git
+git clone https://github.com/MusapSatan/smart-file-organizer.git
 ```
 
 Move into the project directory:
