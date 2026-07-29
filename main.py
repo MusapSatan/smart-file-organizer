@@ -4,7 +4,7 @@ from organizer import organize_downloads
 
 
 def main():
-    download_folder = Path.home() / "Downloads"
+    download_folder = Path("C:/Users/musap/Desktop/deneme1236")
 
     stats = organize_downloads(download_folder)
 
